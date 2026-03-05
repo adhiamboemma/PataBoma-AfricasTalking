@@ -1,0 +1,82 @@
+[
+  {
+    "model": "listings.house",
+    "pk": 1,
+    "fields": {
+      "title": "Spacious 1BR near Roysambu Stage",
+      "house_type": "one_bedroom",
+      "area": "roysambu",
+      "rent_per_month": 12000,
+      "landlord_name": "Mama Wanjiku",
+      "landlord_phone": "0712345678",
+      "description": "Water included. Electricity prepaid. 5 min walk to stage. Secure compound with watchman.",
+      "is_available": true,
+      "date_listed": "2024-01-15T08:00:00Z",
+      "date_updated": "2024-01-15T08:00:00Z"
+    }
+  },
+  {
+    "model": "listings.house",
+    "pk": 2,
+    "fields": {
+      "title": "Clean Bedsitter off Roysambu Road",
+      "house_type": "bedsitter",
+      "area": "roysambu",
+      "rent_per_month": 7500,
+      "landlord_name": "Mzee Kamau",
+      "landlord_phone": "0723456789",
+      "description": "Self-contained. Shared compound. Near Roysambu market. No deposit required.",
+      "is_available": true,
+      "date_listed": "2024-01-20T09:00:00Z",
+      "date_updated": "2024-01-20T09:00:00Z"
+    }
+  },
+  {
+    "model": "listings.house",
+    "pk": 3,
+    "fields": {
+      "title": "2BR Family House, Roysambu Estate",
+      "house_type": "two_bedroom",
+      "area": "roysambu",
+      "rent_per_month": 18000,
+      "landlord_name": "Bwana Ochieng",
+      "landlord_phone": "0734567890",
+      "description": "Spacious 2BR. Parking available. Borehole water. Near Roysambu Primary School.",
+      "is_available": true,
+      "date_listed": "2024-02-01T10:00:00Z",
+      "date_updated": "2024-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "listings.house",
+    "pk": 4,
+    "fields": {
+      "title": "Single Room, Zimmerman Near Stage",
+      "house_type": "single",
+      "area": "zimmerman",
+      "rent_per_month": 4500,
+      "landlord_name": "Mama Akinyi",
+      "landlord_phone": "0745678901",
+      "description": "Shared bathroom. Water available. Close to Zimmerman stage. Quiet neighbourhood.",
+      "is_available": true,
+      "date_listed": "2024-02-05T11:00:00Z",
+      "date_updated": "2024-02-05T11:00:00Z"
+    }
+  },
+  {
+    "model": "listings.house",
+    "pk": 5,
+    "fields": {
+      "title": "1BR Kasarani, Near Mwiki Road",
+      "house_type": "one_bedroom",
+      "area": "kasarani",
+      "rent_per_month": 10000,
+      "landlord_name": "Bwana Njoroge",
+      "landlord_phone": "0756789012",
+      "description": "Modern 1BR. Tiled floors. Prepaid electricity. 10 min to Kasarani stadium.",
+      "is_available": true,
+      "date_listed": "2024-02-10T12:00:00Z",
+      "date_updated": "2024-02-10T12:00:00Z"
+    }
+  }
+]
